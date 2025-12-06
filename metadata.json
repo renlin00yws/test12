@@ -1,0 +1,5 @@
+{
+  "name": "Copy of IBDP Math AA HL Adaptive Review",
+  "description": "An adaptive revision system for IBDP Math AA HL that decomposes complex exam questions into single skills for targeted remediation using Gemini AI.",
+  "requestFramePermissions": []
+}
